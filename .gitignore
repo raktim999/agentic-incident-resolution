@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# AWS
+.aws/
+
+# Vector store indexes (regenerated at runtime)
+faiss_index/
+*.index
+
+# Logs & audit trails (contain sensitive data)
+logs/
+*.log
+audit_trail*.jsonl
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
